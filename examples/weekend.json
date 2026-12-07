@@ -1,0 +1,17 @@
+{
+  "minimum_rest_minutes": 120,
+  "coverage": [
+    {"service":"checkout","start":"2026-12-12T00:00Z","end":"2026-12-13T00:00Z"},
+    {"service":"payments","start":"2026-12-12T06:00Z","end":"2026-12-12T18:00Z"}
+  ],
+  "slots": [
+    {"id":"checkout-am","service":"checkout","assignee":"Ari","start":"2026-12-12T00:00Z","end":"2026-12-12T12:00Z"},
+    {"id":"checkout-pm","service":"checkout","assignee":"Bo","start":"2026-12-12T12:00Z","end":"2026-12-13T00:00Z"},
+    {"id":"payments-am","service":"payments","assignee":"Cel","start":"2026-12-12T10:00+04:00","end":"2026-12-12T16:00+04:00"},
+    {"id":"payments-pm","service":"payments","assignee":"Dev","start":"2026-12-12T12:00Z","end":"2026-12-12T18:00Z"}
+  ],
+  "blackouts": [
+    {"assignee":"Ari","start":"2026-12-12T16:00Z","end":"2026-12-12T20:00Z","reason":"Reserved travel window"}
+  ],
+  "swaps": [{"left":"checkout-am","right":"checkout-pm"}]
+}
